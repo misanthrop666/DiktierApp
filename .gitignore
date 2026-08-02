@@ -1,0 +1,7 @@
+.build/
+*.app/
+*.icns
+*.iconset/
+.DS_Store
+*.swp
+*.orig

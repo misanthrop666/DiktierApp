@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>de.laboxx.diktierapp</string>
+    <key>CFBundleName</key>
+    <string>DiktierApp</string>
+    <key>CFBundleDisplayName</key>
+    <string>DiktierApp</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleExecutable</key>
+    <string>DiktierApp</string>
+    <key>LSUIElement</key>
+    <false/>
+    <key>CFBundleIconFile</key>
+    <string>DiktierApp</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>DiktierApp benötigt Zugriff auf das Mikrofon für die Diktat-Funktion.</string>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+</dict>
+</plist>
